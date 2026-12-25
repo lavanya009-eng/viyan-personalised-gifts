@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://viyan-gifts.netlify.app/sitemap.xml
