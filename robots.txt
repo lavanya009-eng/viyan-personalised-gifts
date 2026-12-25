@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://viyan-gifts.netlify.app/sitemap.xml
+Sitemap: https://viyan-personalised-gifts-final.dr-lavanyakampa.workers.dev/sitemap.xml

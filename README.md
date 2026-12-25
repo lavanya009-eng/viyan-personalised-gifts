@@ -4,13 +4,13 @@
 
 ## Edit
 - Products and prices: js/products.js (price:null shows "Contact for Price"). Put photos in images/ (under 200 KB each) and set image:"images/name.jpg".
-- Your web address: find and replace https://viyan-gifts.netlify.app in all .html files, sitemap.xml and robots.txt.
+- Your web address: find and replace https://viyan-personalised-gifts-final.dr-lavanyakampa.workers.dev in all .html files, sitemap.xml and robots.txt.
 
 ## Run on your computer
 Unzip and double-click index.html.
 
-## Publish on Netlify
-1. Sign in at app.netlify.com. 2. Add new project > Deploy manually. 3. Drag the unzipped viyan folder in. 4. Set the site name. To update, drag the folder again under Deploys.
+## Publish (Cloudflare via GitHub)
+Upload these files to the same place in your repository as the old ones and commit. Keep any wrangler or workflow files already there.
 
 ## Google (listing is not automatic)
 - Search Console (search.google.com/search-console): add a URL-prefix property, choose "HTML tag", paste the tag inside <head> of index.html, redeploy, Verify. Then submit sitemap.xml under Sitemaps and use URL Inspection > Request indexing.
